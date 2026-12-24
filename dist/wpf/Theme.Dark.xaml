@@ -1,0 +1,17 @@
+<!-- File sinh tự động từ tokens.json, không sửa tay. -->
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="BgBrush" Color="#000000"/>
+  <SolidColorBrush x:Key="SurfaceBrush" Color="#1C1C1E"/>
+  <SolidColorBrush x:Key="TextBrush" Color="#F5F5F7"/>
+  <SolidColorBrush x:Key="TextMutedBrush" Color="#A1A1A6"/>
+  <SolidColorBrush x:Key="BorderBrush" Color="#3A3A3C"/>
+  <SolidColorBrush x:Key="AccentBrush" Color="#4DA3FF"/>
+  <SolidColorBrush x:Key="OnAccentBrush" Color="#000000"/>
+  <SolidColorBrush x:Key="DangerBrush" Color="#FF6B60"/>
+  <Thickness x:Key="SpaceS">8</Thickness>
+  <Thickness x:Key="SpaceM">16</Thickness>
+  <Thickness x:Key="SpaceL">24</Thickness>
+  <CornerRadius x:Key="RadiusControl">10</CornerRadius>
+  <CornerRadius x:Key="RadiusCard">16</CornerRadius>
+</ResourceDictionary>
